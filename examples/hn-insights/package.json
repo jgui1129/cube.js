@@ -6,7 +6,7 @@
     "dev": "./node_modules/.bin/cubejs-dev-server"
   },
   "dependencies": {
-    "@cubejs-backend/athena-driver": "^0.9.2",
+    "@cubejs-backend/athena-driver": "^1.4.4",
     "@cubejs-backend/mysql-driver": "^0.9.2",
     "@cubejs-backend/server": "^0.9.2",
     "@cubejs-backend/serverless": "^0.9.2",
